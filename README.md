@@ -1,9 +1,9 @@
 # InformationGathering
 Information Gathering Techiques
 ```
-Pavitra .J
-212224110043
-CSE (IOT)
+YAZHINI R R
+212224100063
+CSE (CYBER SECURITY)
 ```
 # To perform information gathering techniques
 
